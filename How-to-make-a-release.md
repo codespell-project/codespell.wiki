@@ -6,6 +6,9 @@ Following https://github.com/codespell-project/codespell/pull/2523:
    1. `pyproject.toml`
       1. The minimum version under `requires-python`
       1. All supported versions are listed under `classifiers`
+   1. Ensure one version (the minimum?) is listed under `appveyor.yml`
+
+1. Ensure the CI still passes after the above changes.
 
 2. Create a published release on GitHub:
 
