@@ -2,8 +2,10 @@ Following https://github.com/codespell-project/codespell/pull/2523:
 
 1. Before creating a release, ensure all supported Python versions are listed in the following places:
 
-- `.github/workflows/codespell-private.yml`
-- `pyproject.toml`
+   1. `.github/workflows/codespell-private.yml`
+   1. `pyproject.toml`
+      1. The minimum version under `requires-python`
+      1. All supported versions are listed under `classifiers`
 
 2. Create a published release on GitHub:
 
